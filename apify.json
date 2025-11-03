@@ -1,0 +1,21 @@
+{
+  "name": "linkedin-scraper",
+  "version": "0.0.1",
+  "description": "Scrape LinkedIn profiles using Selenium + FastAPI",
+  "main": "main.py",
+  "type": "node", 
+  "buildTag": "latest",
+  "defaultRunEnv": "docker",
+  "env": {
+    "LINKEDIN_USERNAME": {
+      "description": "Your LinkedIn email",
+      "required": true,
+      "default": ""
+    },
+    "LINKEDIN_PASSWORD": {
+      "description": "Your LinkedIn password",
+      "required": true,
+      "default": ""
+    }
+  }
+}
